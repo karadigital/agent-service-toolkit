@@ -53,6 +53,7 @@ def get_or_create_user_id() -> str:
 
 
 async def main() -> None:
+
     st.set_page_config(
         page_title=APP_TITLE,
         page_icon=APP_ICON,
